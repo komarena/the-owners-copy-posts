@@ -13,5 +13,6 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Tue, Dec 1, 2026 | [Chapter 5 · Positioning](2026-12-01-tue-positioning/) | 4 |
 | Wed, Dec 2, 2026 | [Chapter 1 · Ninth grade](2026-12-02-wed-ninth-grade/) | 5 |
 | Thu, Dec 3, 2026 | [Chapter 6 · Before you pay for a website](2026-12-03-thu-before-you-pay-for-a-website/) | 4 |
+| Fri, Dec 4, 2026 | [Chapter 2 · The meeting that changed how I saw my own work](2026-12-04-fri-the-meeting/) | 5 |
 
 The same posts, with slide previews, are on the week page: https://claude.ai/artifact/4Z9PBrievbPkvt1F3TD6EH
