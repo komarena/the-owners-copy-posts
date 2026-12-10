@@ -7,6 +7,7 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 - One folder = one day’s post. Post it on that date.
 - Dec 5 and Dec 6 are catch-up posts that were missed over the weekend: post them on Dec 7, together with the Dec 7 post. The first slide keeps its original date.
 - Slides: `1.png`, `2.png`, … in this order, 1080×1350, as one carousel.
+- **New schedule from Dec 11.** Short “Start” posts (one picture each, not from the book) go out on Dec 11, 12, 13, 15 and 16. The book posts first planned for Dec 11, 12 and 13 now go out on Dec 18, 19 and 20; their first slide shows the new date.
 - Caption: `caption.txt`. Use the top part for Instagram and Facebook, exactly as written. The part under `### LinkedIn` is for LinkedIn only.
 
 | Date | Post | Slides |
@@ -21,8 +22,15 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Tue, Dec 8, 2026 | [Chapter 5 · Customer lifetime value](2026-12-08-tue-customer-lifetime-value/) | 4 |
 | Wed, Dec 9, 2026 | [Chapter 1 · The perfect first job](2026-12-09-wed-the-perfect-first-job/) | 4 |
 | Thu, Dec 10, 2026 | [Chapter 6 · Your Black Friday buyers aren’t customers yet](2026-12-10-thu-your-black-friday-buyers/) | 4 |
-| Fri, Dec 11, 2026 | [Chapter 2 · The job that paid the same for one day a week](2026-12-11-fri-one-day-a-week/) | 5 |
-| Sat, Dec 12, 2026 | [Chapter 4 · The colleague who vanished with my prepayment](2026-12-12-sat-the-colleague-who-vanished/) | 5 |
-| Sun, Dec 13, 2026 | [Chapter 3 · Even when I’m excited, I make myself stop](2026-12-13-sun-even-when-im-excited/) | 6 |
+| Fri, Dec 11, 2026 | [Start · My fitness coach and I had a disagreement about chicken](2026-12-11-fri-start-coach-and-chicken/) | 1 picture |
+| Sat, Dec 12, 2026 | [Start · The best plan is the one you’ll actually start](2026-12-12-sat-start-the-plan-you-will-start/) | 1 picture |
+| Sun, Dec 13, 2026 | [Start · Three things you hear, and what I’d say instead](2026-12-13-sun-start-three-things-you-hear/) | 1 picture |
+| Mon, Dec 14, 2026 | Chapter 7 · Market review (added on Monday, once approved) | |
+| Tue, Dec 15, 2026 | [Start · A gift only works when the price tag is still on it](2026-12-15-tue-start-the-price-tag-on-a-gift/) | 1 picture |
+| Wed, Dec 16, 2026 | [Start · We started with one form, together](2026-12-16-wed-start-one-form-together/) | 1 picture |
+| Thu, Dec 17, 2026 | Chapter 6 · Marketing advice (added once approved) | |
+| Fri, Dec 18, 2026 | [Chapter 2 · The job that paid the same for one day a week](2026-12-18-fri-one-day-a-week/) | 5 |
+| Sat, Dec 19, 2026 | [Chapter 4 · The colleague who vanished with my prepayment](2026-12-19-sat-the-colleague-who-vanished/) | 5 |
+| Sun, Dec 20, 2026 | [Chapter 3 · Even when I’m excited, I make myself stop](2026-12-20-sun-even-when-im-excited/) | 6 |
 
 The same posts, with slide previews, are on the week page: https://claude.ai/artifact/4Z9PBrievbPkvt1F3TD6EH
