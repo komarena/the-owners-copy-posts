@@ -25,7 +25,7 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Fri, Dec 11, 2026 | [Start · My fitness coach and I had a disagreement about chicken](2026-12-11-fri-start-coach-and-chicken/) | 1 picture |
 | Sat, Dec 12, 2026 | [Start · The best plan is the one you’ll actually start](2026-12-12-sat-start-the-plan-you-will-start/) | 1 picture |
 | Sun, Dec 13, 2026 | [Start · Three things you hear, and what I’d say instead](2026-12-13-sun-start-three-things-you-hear/) | 1 picture |
-| Mon, Dec 14, 2026 | Chapter 7 · Market review (added on Monday, once approved) | |
+| Mon, Dec 14, 2026 | [Chapter 7 · Market review: the ad is becoming the store](2026-12-14-mon-market-review-the-ad-is-becoming-the-store/) | 8 |
 | Tue, Dec 15, 2026 | [Start · A gift only works when the price tag is still on it](2026-12-15-tue-start-the-price-tag-on-a-gift/) | 1 picture |
 | Wed, Dec 16, 2026 | [Start · We started with one form, together](2026-12-16-wed-start-one-form-together/) | 1 picture |
 | Thu, Dec 17, 2026 | Chapter 6 · Marketing advice (added once approved) | |
