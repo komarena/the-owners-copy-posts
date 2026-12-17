@@ -4,11 +4,13 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 
 **Every folder in this repository is approved and ready to post.**
 
+**From December 17, this repository is the only source for posts.** The week page (claude.ai artifact) is no longer updated: if it says something different, follow this repository. Posts are for Instagram and Facebook only.
+
 - One folder = one day’s post. Post it on that date.
 - Dec 5 and Dec 6 are catch-up posts that were missed over the weekend: post them on Dec 7, together with the Dec 7 post. The first slide keeps its original date.
 - Slides: `1.png`, `2.png`, … in this order, 1080×1350, as one carousel.
 - **New schedule from Dec 11.** Short “Start” posts (one picture each, not from the book) go out on Dec 11, 12, 13, 15 and 16. The book posts first planned for Dec 11, 12 and 13 now go out on Dec 18, 19 and 20; their first slide shows the new date.
-- Caption: `caption.txt`. Use the top part for Instagram and Facebook, exactly as written. The part under `### LinkedIn` is for LinkedIn only.
+- Caption: `caption.txt`, exactly as written, including line breaks and hashtags. Some older captions have a part under `### LinkedIn`: ignore that part.
 
 | Date | Post | Slides |
 |---|---|---|
@@ -28,9 +30,7 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Mon, Dec 14, 2026 | [Chapter 7 · Market review: the ad is becoming the store](2026-12-14-mon-market-review-the-ad-is-becoming-the-store/) | 8 |
 | Tue, Dec 15, 2026 | [Start · A gift only works when the price tag is still on it](2026-12-15-tue-start-the-price-tag-on-a-gift/) | 1 picture |
 | Wed, Dec 16, 2026 | [Start · We started with one form, together](2026-12-16-wed-start-one-form-together/) | 1 picture |
-| Thu, Dec 17, 2026 | Chapter 6 · Marketing advice (added once approved) | |
+| Thu, Dec 17, 2026 | [Chapter 6 · One post, one offer](2026-12-17-thu-one-post-one-offer/) | 4 |
 | Fri, Dec 18, 2026 | [Chapter 2 · The job that paid the same for one day a week](2026-12-18-fri-one-day-a-week/) | 5 |
 | Sat, Dec 19, 2026 | [Chapter 4 · The colleague who vanished with my prepayment](2026-12-19-sat-the-colleague-who-vanished/) | 5 |
 | Sun, Dec 20, 2026 | [Chapter 3 · Even when I’m excited, I make myself stop](2026-12-20-sun-even-when-im-excited/) | 6 |
-
-The same posts, with slide previews, are on the week page: https://claude.ai/artifact/4Z9PBrievbPkvt1F3TD6EH
