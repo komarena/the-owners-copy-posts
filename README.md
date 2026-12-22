@@ -35,3 +35,5 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Sat, Dec 19, 2026 | [Chapter 4 · The colleague who vanished with my prepayment](2026-12-19-sat-the-colleague-who-vanished/) | 5 |
 | Sun, Dec 20, 2026 | [Chapter 3 · Even when I’m excited, I make myself stop](2026-12-20-sun-even-when-im-excited/) | 6 |
 | Mon, Dec 21, 2026 | [Chapter 7 · Market review: ChatGPT learns marketing](2026-12-21-mon-market-review-chatgpt-learns-marketing/) | 8 |
+| Wed, Dec 23, 2026 | [Chapter 1 · Everything scared me, except the marketing](2026-12-23-wed-everything-scared-me-except-the-marketing/) | 4 |
+| Wed, Dec 30, 2026 | [Chapter 1 · Sometimes you leave the game before it beats you](2026-12-30-wed-leave-the-game-before-it-beats-you/) | 5 |
