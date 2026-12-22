@@ -35,5 +35,12 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Sat, Dec 19, 2026 | [Chapter 4 · The colleague who vanished with my prepayment](2026-12-19-sat-the-colleague-who-vanished/) | 5 |
 | Sun, Dec 20, 2026 | [Chapter 3 · Even when I’m excited, I make myself stop](2026-12-20-sun-even-when-im-excited/) | 6 |
 | Mon, Dec 21, 2026 | [Chapter 7 · Market review: ChatGPT learns marketing](2026-12-21-mon-market-review-chatgpt-learns-marketing/) | 8 |
+| Tue, Dec 22, 2026 | [Chapter 5 · ROAS: return on ad spend is not profit](2026-12-22-tue-roas-is-not-profit/) | 4 |
 | Wed, Dec 23, 2026 | [Chapter 1 · Everything scared me, except the marketing](2026-12-23-wed-everything-scared-me-except-the-marketing/) | 4 |
+| Thu, Dec 24, 2026 | [Chapter 6 · Four posts for the quiet week](2026-12-24-thu-four-posts-for-the-quiet-week/) | 4 |
+| Fri, Dec 25, 2026 | [Chapter 2 · Nobody in Tampa Bay made pastries like mine](2026-12-25-fri-pastries-like-mine/) | 4 |
+| Sat, Dec 26, 2026 | [Chapter 4 · In a small team, everyone has to believe in the product](2026-12-26-sat-everyone-believes-in-the-product/) | 3 |
+| Sun, Dec 27, 2026 | [Chapter 3 · Business owner, wife and mom. And a lot of chaos](2026-12-27-sun-owner-wife-and-mom/) | 4 |
+| Tue, Dec 29, 2026 | [Chapter 5 · Funnel: most people don’t buy on the first visit](2026-12-29-tue-funnel/) | 4 |
 | Wed, Dec 30, 2026 | [Chapter 1 · Sometimes you leave the game before it beats you](2026-12-30-wed-leave-the-game-before-it-beats-you/) | 5 |
+| Thu, Dec 31, 2026 | [Chapter 6 · Your 2027 marketing plan fits on one page](2026-12-31-thu-plan-2027-on-one-page/) | 4 |
