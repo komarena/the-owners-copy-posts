@@ -41,6 +41,7 @@ Carousel posts for Instagram and Facebook by Alena Komarova, Komarena Marketing 
 | Fri, Dec 25, 2026 | [Chapter 2 · Nobody in Tampa Bay made pastries like mine](2026-12-25-fri-pastries-like-mine/) | 4 |
 | Sat, Dec 26, 2026 | [Chapter 4 · In a small team, everyone has to believe in the product](2026-12-26-sat-everyone-believes-in-the-product/) | 3 |
 | Sun, Dec 27, 2026 | [Chapter 3 · Business owner, wife and mom. And a lot of chaos](2026-12-27-sun-owner-wife-and-mom/) | 4 |
+| Mon, Dec 28, 2026 | [Chapter 7 · Market review: ads are moving into AI](2026-12-28-mon-market-review-ads-are-moving-into-ai/) | 8 |
 | Tue, Dec 29, 2026 | [Chapter 5 · Funnel: most people don’t buy on the first visit](2026-12-29-tue-funnel/) | 4 |
 | Wed, Dec 30, 2026 | [Chapter 1 · Sometimes you leave the game before it beats you](2026-12-30-wed-leave-the-game-before-it-beats-you/) | 5 |
 | Thu, Dec 31, 2026 | [Chapter 6 · Your 2027 marketing plan fits on one page](2026-12-31-thu-plan-2027-on-one-page/) | 4 |
